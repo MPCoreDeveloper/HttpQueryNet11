@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/HttpQueryNet11.Api/HttpQueryNet11.Api.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/HttpQueryNet11.Tests/HttpQueryNet11.Tests.csproj" />
+  </Folder>
+</Solution>
